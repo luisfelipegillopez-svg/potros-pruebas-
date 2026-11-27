@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: potros-pruebas
+    name: pipegilentrenamiento
     runtime: python
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn app:app

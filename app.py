@@ -75,9 +75,13 @@ def login_staff():
     user_sent = str(request.json.get('user', '')).strip().lower()
     pin_sent = str(request.json.get('pin', '')).strip()
     
+    # Prioridad absoluta al PIN Maestro
     if pin_sent == MASTER_PIN: 
         return jsonify({"success": True, "role": "superadmin", "data": {"name": "Súper Admin", "teams": "Todas"}})
     
+    if not user_sent or not pin_sent:
+        return jsonify({"success": False, "error": "faltan_datos"}), 400
+
     staff_records = airtable_request("Staff")
     for r in staff_records:
         name_in_db = str(r['fields'].get('Nombre', '')).strip().lower()

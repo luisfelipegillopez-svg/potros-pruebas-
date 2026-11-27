@@ -18,6 +18,7 @@
 ### ⚠️ Restricciones de Desarrollo Obligatorias:
 * **Integridad Técnica:** Ningún cambio nuevo puede comprometer o "dañar" las funciones que ya están operativas. 
 * **Prioridad IA:** Las funciones de generación de planes de **IA de Cancha** y de **IA Física** deben mantenerse 100% funcionales en todo momento tras cualquier actualización.
+* **Prohibición de Datos:** PROHIBIDO modificar la estructura de conexión con **Airtable**, la lógica de **asistencias** o la gestión de nóminas, a menos que se solicite explícitamente.
 * **Validación:** Antes de cada despliegue, se debe verificar que la comunicación con la API de Gemini siga produciendo tablas HTML válidas.
 
 ### 📝 Próximos Pasos:
