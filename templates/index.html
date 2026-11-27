@@ -124,10 +124,11 @@
         <nav class="bg-indigo-950 text-white sticky top-0 z-40 shadow-lg border-b-[3px] border-emerald-500">
             <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
                 <div class="flex items-center gap-3 cursor-pointer" onclick="window.app.showView('categories')">
-                    <img src="/static/logos/logo-potros-texto.jpg" alt="Logo" class="h-10 md:h-12 w-auto object-contain rounded-lg">
+                    <img src="/static/logos/logo-pipegil.jpg" alt="Logo" class="h-10 md:h-12 w-auto object-contain rounded-lg">
                     <h1 class="text-xl md:text-2xl font-black uppercase hidden sm:block tracking-tighter ml-2">PipeGil Entrenamiento</h1>
                 </div>
                 <div class="flex items-center gap-4">
+                    <button onclick="window.app.showGymExercises()" class="bg-gradient-to-r from-emerald-500 to-teal-400 text-indigo-950 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider shadow-lg hover:brightness-110 active:scale-95 transition-all flex items-center gap-1.5"><span class="text-sm">🏋️</span> GYM & VIDEOS</button>
                     <button onclick="alert('Librería PDF cargada: ' + (typeof html2pdf !== 'undefined'))" class="bg-yellow-400 text-black px-4 py-2 rounded-xl text-[10px] font-black uppercase">⚠️ TEST PDF</button>
                     <div id="user-badge" class="hidden items-center gap-2 bg-white/5 px-4 py-2 rounded-xl border border-white/10">
                         <div class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></div>
@@ -146,12 +147,13 @@
             <section id="view-categories" class="view active">
                 <div class="public-only">
                     <div class="relative bg-indigo-950 rounded-[50px] p-8 md:p-16 text-white mb-12 overflow-hidden border-b-[8px] border-emerald-500 shadow-2xl">
-                        <img src="/static/logos/logo-potros-simbolo.jpg" class="absolute top-1/2 right-0 -translate-y-1/2 opacity-10 w-96 h-96 grayscale rounded-full" alt="Fondo">
+                        <img src="/static/logos/logo-pipegil.jpg" class="absolute top-1/2 right-0 -translate-y-1/2 opacity-10 w-96 h-96 grayscale rounded-full" alt="Fondo">
                         <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                             <div>
-                                <img src="/static/logos/logo-potros-texto.jpg" alt="Logo" class="h-20 mb-8 rounded-2xl shadow-xl">
+                                <img src="/static/logos/logo-pipegil.jpg" alt="Logo" class="h-20 mb-8 rounded-2xl shadow-xl">
                                 <h2 class="text-4xl md:text-6xl font-black uppercase leading-none tracking-tighter mb-4">PLATAFORMA <span class="text-emerald-400 italic">PIPEGIL</span> ENTRENAMIENTO</h2>
-                                <p class="text-slate-400 font-bold text-sm md:text-lg uppercase tracking-widest opacity-80 mb-8">Software de Gestión Élite para Voleibol de Alto Rendimiento</p>
+                                <p class="text-slate-400 font-bold text-sm md:text-lg uppercase tracking-widest opacity-80 mb-6">Software de Alto Rendimiento • Gimnasio, Fuerza y Biomecánica</p>
+                                <button onclick="window.app.showGymExercises()" class="bg-gradient-to-r from-emerald-500 to-teal-400 text-indigo-950 px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest shadow-xl hover:brightness-110 active:scale-95 transition-all inline-flex items-center gap-2"><span>🏋️</span> ENTRAR A ZONA GYM & VIDEOS</button>
                             </div>
                             <div class="hidden lg:block bg-white/5 p-8 rounded-[40px] border border-white/10 backdrop-blur-md">
                                 <h4 class="text-[10px] font-black uppercase tracking-widest text-emerald-400 mb-4 text-center">ADN PipeGil Entrenamiento (Global)</h4>
@@ -200,13 +202,65 @@
                 <div id="athletes-grid" class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6"></div>
             </section>
 
+            <!-- SECCIÓN 🏋️ GYM & VIDEOS PIPEGIL -->
+            <section id="view-gym" class="view">
+                <div class="relative bg-gradient-to-br from-indigo-950 via-slate-900 to-indigo-900 rounded-[45px] p-8 md:p-12 text-white mb-10 overflow-hidden border-b-[8px] border-emerald-500 shadow-2xl">
+                    <img src="/static/logos/logo-pipegil.jpg" class="absolute top-1/2 right-4 -translate-y-1/2 opacity-15 w-80 h-80 object-cover rounded-full" alt="Fondo Gym">
+                    <div class="relative z-10 flex flex-col md:flex-row justify-between items-center gap-6">
+                        <div class="flex items-center gap-6">
+                            <img src="/static/logos/logo-pipegil.jpg" alt="Logo PipeGil" class="h-20 md:h-24 w-20 md:w-24 object-cover rounded-3xl shadow-xl border-2 border-emerald-500/50">
+                            <div>
+                                <span class="bg-emerald-500/20 text-emerald-400 text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full border border-emerald-500/30">Módulo Gym & Fuerza</span>
+                                <h2 class="text-3xl md:text-5xl font-black uppercase leading-none tracking-tighter mt-2">ZONA GYM <span class="text-emerald-400 italic">PIPEGIL</span></h2>
+                                <p class="text-slate-300 text-xs md:text-sm font-semibold mt-2 opacity-90">Biblioteca Biomecánica con Videos HD de Técnica y Creador de Rutinas</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-3">
+                            <button onclick="window.app.openGymWorkoutModal()" class="bg-emerald-500 hover:bg-emerald-400 text-indigo-950 px-6 py-4 rounded-2xl font-black text-xs uppercase tracking-wider shadow-lg flex items-center gap-2 active:scale-95 transition-all">
+                                <span>📋</span> MI RUTINA (<span id="gym-cart-count">0</span>)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Muscle Filters & Search -->
+                <div class="bg-white p-6 rounded-[35px] border border-slate-100 shadow-sm mb-10">
+                    <div class="flex flex-col md:flex-row justify-between items-center gap-4 mb-6">
+                        <div class="relative w-full md:w-96">
+                            <input type="text" id="gym-search-input" oninput="window.app.filterGymSearch()" placeholder="🔍 Buscar por nombre o equipo..." class="w-full bg-slate-50 border-2 border-slate-100 px-5 py-3.5 rounded-2xl text-xs font-bold text-indigo-950 outline-none focus:border-emerald-500 transition-all">
+                        </div>
+                        <div class="text-[11px] font-black text-slate-400 uppercase tracking-wider">
+                            Mostrando <span id="gym-count-display" class="text-emerald-600 font-black">0</span> ejercicios
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-2" id="gym-muscle-chips">
+                        <button onclick="window.app.filterGymByMuscle('todos')" class="gym-chip active bg-indigo-950 text-white px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider transition-all">Todos</button>
+                        <button onclick="window.app.filterGymByMuscle('Pecho')" class="gym-chip bg-slate-100 text-slate-700 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-emerald-50 transition-all">🔴 Pecho</button>
+                        <button onclick="window.app.filterGymByMuscle('Espalda / Dorsales')" class="gym-chip bg-slate-100 text-slate-700 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-emerald-50 transition-all">🔵 Espalda</button>
+                        <button onclick="window.app.filterGymByMuscle('Hombros')" class="gym-chip bg-slate-100 text-slate-700 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-emerald-50 transition-all">🟡 Hombros</button>
+                        <button onclick="window.app.filterGymByMuscle('Bíceps')" class="gym-chip bg-slate-100 text-slate-700 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-emerald-50 transition-all">🟣 Bíceps</button>
+                        <button onclick="window.app.filterGymByMuscle('Tríceps')" class="gym-chip bg-slate-100 text-slate-700 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-emerald-50 transition-all">🟢 Tríceps</button>
+                        <button onclick="window.app.filterGymByMuscle('Cuádriceps')" class="gym-chip bg-slate-100 text-slate-700 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-emerald-50 transition-all">🟠 Cuádriceps</button>
+                        <button onclick="window.app.filterGymByMuscle('Isquiotibiales')" class="gym-chip bg-slate-100 text-slate-700 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-emerald-50 transition-all">🟤 Isquios</button>
+                        <button onclick="window.app.filterGymByMuscle('Glúteos')" class="gym-chip bg-slate-100 text-slate-700 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-emerald-50 transition-all">⚪ Glúteos</button>
+                        <button onclick="window.app.filterGymByMuscle('Abdomen')" class="gym-chip bg-slate-100 text-slate-700 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-emerald-50 transition-all">⚫ Abdomen</button>
+                    </div>
+                </div>
+
+                <!-- Exercise Cards Grid -->
+                <div id="gym-exercises-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Dinámicamente llenado por JavaScript -->
+                </div>
+            </section>
+
             <section id="view-profile" class="view">
                 <div id="profile-content" class="max-w-5xl mx-auto"></div>
             </section>
 
             <section id="view-compare" class="view">
                 <div class="max-w-6xl mx-auto bg-indigo-950 rounded-[50px] p-12 text-white border-b-[10px] border-emerald-500 shadow-2xl relative overflow-hidden">
-                    <img src="/static/logos/logo-potros-simbolo.jpg" class="absolute top-1/2 right-0 -translate-y-1/2 opacity-5 w-[600px] h-[600px] grayscale rounded-full">
+                    <img src="/static/logos/logo-pipegil.jpg" class="absolute top-1/2 right-0 -translate-y-1/2 opacity-5 w-[600px] h-[600px] grayscale rounded-full">
                     <div class="relative z-10 text-center mb-10"><h2 class="text-4xl font-black uppercase tracking-tighter mb-2">Comparador Élite</h2><p class="text-emerald-400 font-black text-xs tracking-widest uppercase">Análisis Superpuesto</p></div>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
                         <div><label class="text-[10px] font-black uppercase opacity-50 block mb-2">Atleta A</label><select id="compare-a" class="form-input text-indigo-950 text-sm" onchange="window.app.updateCompare()"></select></div>
@@ -292,7 +346,7 @@
     </div>
 
     <div id="loginOverlay" class="fixed inset-0 z-[100] flex items-center justify-center bg-indigo-950/90 backdrop-blur-md" style="display:none">
-        <div class="bg-white p-10 rounded-[45px] w-11/12 max-w-md shadow-2xl text-center"><div class="mb-10"><img src="/static/logos/logo-potros-texto.jpg" alt="Logo" class="mx-auto h-28 object-contain mb-6 rounded-3xl shadow-lg border border-slate-100"><h2 class="text-2xl font-black text-indigo-950 mb-1 uppercase tracking-tighter">PipeGil Entrenamiento</h2><p class="text-emerald-500 text-[10px] font-black uppercase tracking-widest">Gestión de Alto Rendimiento</p></div><div class="space-y-4"><div class="flex bg-slate-100 p-1 rounded-xl mb-6"><button onclick="window.app.toggleLoginMode('staff')" id="btn-mode-staff" class="flex-1 py-2 text-[9px] font-black uppercase tracking-widest rounded-lg bg-indigo-950 text-white transition-all">Staff Técnico</button><button onclick="window.app.toggleLoginMode('parents')" id="btn-mode-parents" class="flex-1 py-2 text-[9px] font-black uppercase tracking-widest rounded-lg text-slate-400 transition-all">Consulta Padres</button></div><div id="login-staff-fields" class="space-y-4">
+        <div class="bg-white p-10 rounded-[45px] w-11/12 max-w-md shadow-2xl text-center"><div class="mb-10"><img src="/static/logos/logo-pipegil.jpg" alt="Logo" class="mx-auto h-28 object-contain mb-6 rounded-3xl shadow-lg border border-slate-100"><h2 class="text-2xl font-black text-indigo-950 mb-1 uppercase tracking-tighter">PipeGil Entrenamiento</h2><p class="text-emerald-500 text-[10px] font-black uppercase tracking-widest">Gestión de Alto Rendimiento</p></div><div class="space-y-4"><div class="flex bg-slate-100 p-1 rounded-xl mb-6"><button onclick="window.app.toggleLoginMode('staff')" id="btn-mode-staff" class="flex-1 py-2 text-[9px] font-black uppercase tracking-widest rounded-lg bg-indigo-950 text-white transition-all">Staff Técnico</button><button onclick="window.app.toggleLoginMode('parents')" id="btn-mode-parents" class="flex-1 py-2 text-[9px] font-black uppercase tracking-widest rounded-lg text-slate-400 transition-all">Consulta Padres</button></div><div id="login-staff-fields" class="space-y-4">
     <input type="text" id="login-user" placeholder="Nombre de Usuario" class="w-full bg-slate-50 border-2 border-slate-100 p-5 rounded-2xl text-indigo-950 font-bold text-center outline-none focus:border-indigo-950">
     <input type="password" id="login-pin" placeholder="PIN de Acceso" class="w-full bg-slate-50 border-2 border-slate-100 p-5 rounded-2xl text-indigo-950 font-black text-center tracking-[0.5em] outline-none focus:border-indigo-950">
 </div><div id="login-parent-fields" class="hidden space-y-4"><input type="number" id="login-dni" placeholder="N° Documento Deportista" class="w-full bg-slate-50 border-2 border-slate-100 p-5 rounded-2xl text-indigo-950 font-black text-center outline-none focus:border-indigo-950"></div><button onclick="window.app.handleLogin()" class="w-full bg-emerald-500 text-indigo-950 font-black py-5 rounded-2xl mt-4 uppercase tracking-widest shadow-lg active:scale-95 transition-all">Ingresar al Sistema</button><div id="staff-only-links" class="pt-6 border-t border-slate-100 mt-6"><button onclick="window.app.showRegisterForm()" class="text-indigo-950 font-black text-[10px] uppercase tracking-widest hover:text-emerald-500 transition-colors">Solicitar Acceso Staff</button></div><button onclick="window.app.hideLoginOverlay()" class="mt-6 text-slate-400 hover:text-indigo-950 font-bold uppercase text-[9px] tracking-widest">Cerrar</button></div></div>
@@ -304,6 +358,48 @@
 
     <div id="adminPanelOverlay" class="fixed inset-0 z-[120] flex items-center justify-center bg-indigo-950/95 backdrop-blur-xl" style="display:none">
         <div class="bg-white p-10 rounded-[50px] w-11/12 max-w-2xl shadow-2xl"><div class="flex justify-between items-center mb-10"><div><h2 class="text-2xl font-black text-indigo-950 uppercase tracking-tighter">Gestión Staff</h2><p class="text-emerald-500 text-[10px] font-black uppercase tracking-widest">Solicitudes Pendientes</p></div><button onclick="window.app.hideAdminPanel()" class="text-slate-300 hover:text-indigo-950 transition-colors font-black text-2xl">×</button></div><div id="pending-coaches-list" class="space-y-4 max-h-[400px] overflow-y-auto pr-2"></div></div>
+    </div>
+
+    <div id="gymWorkoutModal" class="fixed inset-0 z-[130] flex items-center justify-center bg-indigo-950/85 backdrop-blur-md" style="display:none">
+        <div class="bg-white p-8 md:p-10 rounded-[45px] w-11/12 max-w-4xl shadow-2xl max-h-[90vh] flex flex-col border border-slate-100">
+            <div class="flex justify-between items-center pb-6 border-b border-slate-100 mb-6">
+                <div class="flex items-center gap-4">
+                    <img src="/static/logos/logo-pipegil.jpg" alt="Logo" class="h-12 w-12 object-cover rounded-2xl shadow-sm">
+                    <div>
+                        <h2 class="text-2xl font-black text-indigo-950 uppercase tracking-tighter">Mi Rutina de Gym</h2>
+                        <p class="text-emerald-500 text-[10px] font-black uppercase tracking-widest">PipeGil Entrenamiento</p>
+                    </div>
+                </div>
+                <button onclick="window.app.closeGymWorkoutModal()" class="text-slate-400 hover:text-indigo-950 text-2xl font-black">✕</button>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                <div>
+                    <label class="text-[9px] font-black uppercase text-slate-400 block mb-1">Nombre de la Rutina</label>
+                    <input type="text" id="gym-workout-title" value="Rutina de Hipertrofia y Fuerza" class="w-full bg-slate-50 border border-slate-200 px-4 py-2.5 rounded-xl text-xs font-bold text-indigo-950 outline-none">
+                </div>
+                <div>
+                    <label class="text-[9px] font-black uppercase text-slate-400 block mb-1">Atleta / Alumno</label>
+                    <input type="text" id="gym-workout-athlete" placeholder="Nombre del atleta" class="w-full bg-slate-50 border border-slate-200 px-4 py-2.5 rounded-xl text-xs font-bold text-indigo-950 outline-none">
+                </div>
+                <div>
+                    <label class="text-[9px] font-black uppercase text-slate-400 block mb-1">Día / Enfoque</label>
+                    <input type="text" id="gym-workout-focus" value="Día 1 - Tren Superior" class="w-full bg-slate-50 border border-slate-200 px-4 py-2.5 rounded-xl text-xs font-bold text-indigo-950 outline-none">
+                </div>
+            </div>
+
+            <div id="gym-workout-items" class="flex-1 overflow-y-auto space-y-4 pr-2 mb-6 max-h-[400px]">
+                <!-- Se llena dinámicamente -->
+            </div>
+
+            <div class="pt-6 border-t border-slate-100 flex flex-wrap justify-between items-center gap-4">
+                <button onclick="window.app.clearGymWorkout()" class="text-rose-500 hover:text-rose-700 text-xs font-black uppercase tracking-wider">🗑️ Limpiar Todo</button>
+                <div class="flex gap-3">
+                    <button onclick="window.app.shareGymWhatsApp()" class="bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-3 rounded-xl text-xs font-black uppercase tracking-wider flex items-center gap-2 transition-all">📲 Compartir WhatsApp</button>
+                    <button onclick="window.app.exportGymPDF()" class="bg-indigo-950 hover:bg-indigo-900 text-emerald-400 px-6 py-3 rounded-xl text-xs font-black uppercase tracking-wider shadow-lg flex items-center gap-2 transition-all">📥 Descargar PDF</button>
+                </div>
+            </div>
+        </div>
     </div>
 
     <script>
@@ -345,7 +441,7 @@
         },
 
         showView(v) {
-            if (this.isParent && v !== 'profile' && v !== 'categories') return;
+            if (this.isParent && v !== 'profile' && v !== 'categories' && v !== 'gym') return;
             document.querySelectorAll('.view').forEach(x => { x.classList.remove('active'); x.style.display = 'none'; });
             const t = document.getElementById('view-' + v);
             if (t) { t.style.display = 'block'; setTimeout(() => t.classList.add('active'), 10); if (v === 'categories') this.renderRadarGlobal(); }
@@ -654,6 +750,319 @@
                 jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
             };
             html2pdf().set(opt).from(element).save();
+        },
+
+        gymExercises: [],
+        currentGymMuscle: 'todos',
+        currentGymSearch: '',
+        gymWorkout: [],
+        exerciseActiveSettings: {},
+
+        async showGymExercises() {
+            this.showView('gym');
+            if (!this.gymExercises || this.gymExercises.length === 0) {
+                try {
+                    const res = await fetch('/api/exercises');
+                    if (res.ok) {
+                        this.gymExercises = await res.json();
+                    }
+                } catch (e) {
+                    console.error('Error cargando ejercicios de gym:', e);
+                }
+            }
+            this.renderGymGrid();
+        },
+
+        filterGymByMuscle(muscle) {
+            this.currentGymMuscle = muscle;
+            document.querySelectorAll('#gym-muscle-chips .gym-chip').forEach(btn => {
+                if (btn.innerText.includes(muscle) || (muscle === 'todos' && btn.innerText.includes('Todos'))) {
+                    btn.className = 'gym-chip active bg-indigo-950 text-white px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider transition-all';
+                } else {
+                    btn.className = 'gym-chip bg-slate-100 text-slate-700 px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-emerald-50 transition-all';
+                }
+            });
+            this.renderGymGrid();
+        },
+
+        filterGymSearch() {
+            this.currentGymSearch = (document.getElementById('gym-search-input').value || '').trim().toLowerCase();
+            this.renderGymGrid();
+        },
+
+        getExerciseVideo(ex) {
+            const st = this.exerciseActiveSettings[ex.id] || { gender: 'male', angle: 0 };
+            const vids = (st.gender === 'female' && ex.videos_female && ex.videos_female.length > 0) ? ex.videos_female : (ex.videos_male || []);
+            if (!vids || vids.length === 0) return ex.preview_video || '';
+            const angleIdx = Math.min(st.angle || 0, vids.length - 1);
+            return vids[angleIdx];
+        },
+
+        toggleGymGender(exId) {
+            if (!this.exerciseActiveSettings[exId]) this.exerciseActiveSettings[exId] = { gender: 'male', angle: 0 };
+            this.exerciseActiveSettings[exId].gender = this.exerciseActiveSettings[exId].gender === 'male' ? 'female' : 'male';
+            this.updateCardVideo(exId);
+        },
+
+        toggleGymAngle(exId) {
+            if (!this.exerciseActiveSettings[exId]) this.exerciseActiveSettings[exId] = { gender: 'male', angle: 0 };
+            this.exerciseActiveSettings[exId].angle = this.exerciseActiveSettings[exId].angle === 0 ? 1 : 0;
+            this.updateCardVideo(exId);
+        },
+
+        updateCardVideo(exId) {
+            const ex = this.gymExercises.find(e => e.id === exId);
+            if (!ex) return;
+            const vidUrl = this.getExerciseVideo(ex);
+            const videoElem = document.getElementById(`gym-vid-${exId}`);
+            if (videoElem) {
+                videoElem.src = vidUrl;
+                videoElem.load();
+                videoElem.play().catch(() => {});
+            }
+            const st = this.exerciseActiveSettings[exId] || { gender: 'male', angle: 0 };
+            const btnG = document.getElementById(`btn-gender-${exId}`);
+            if (btnG) btnG.innerText = st.gender === 'male' ? '👨 Hombre' : '👩 Mujer';
+            const btnA = document.getElementById(`btn-angle-${exId}`);
+            if (btnA) btnA.innerText = st.angle === 0 ? '🔄 Frente' : '🔄 Lateral';
+        },
+
+        renderGymGrid() {
+            let list = this.gymExercises || [];
+            if (this.currentGymMuscle && this.currentGymMuscle !== 'todos') {
+                list = list.filter(e => (e.muscle || '').toLowerCase() === this.currentGymMuscle.toLowerCase());
+            }
+            if (this.currentGymSearch) {
+                list = list.filter(e => (e.name || '').toLowerCase().includes(this.currentGymSearch) || (e.equipment || '').toLowerCase().includes(this.currentGymSearch));
+            }
+            const countDisp = document.getElementById('gym-count-display');
+            if (countDisp) countDisp.innerText = list.length;
+            const grid = document.getElementById('gym-exercises-grid');
+            if (!grid) return;
+
+            if (list.length === 0) {
+                grid.innerHTML = '<div class="col-span-full py-16 text-center text-slate-400 font-bold uppercase text-xs">No se encontraron ejercicios con este filtro.</div>';
+                return;
+            }
+
+            grid.innerHTML = list.map(ex => {
+                const st = this.exerciseActiveSettings[ex.id] || { gender: 'male', angle: 0 };
+                const vidUrl = this.getExerciseVideo(ex);
+                const stepsHtml = (ex.steps || []).map((s, i) => `<li class="text-[11px] text-slate-600 mb-1 leading-snug"><strong class="text-indigo-950 font-black">${i+1}.</strong> ${s}</li>`).join('');
+
+                return `
+                <div class="bg-white rounded-[35px] border border-slate-100 shadow-md hover:shadow-xl transition-all overflow-hidden flex flex-col">
+                    <div class="relative bg-slate-950 h-64 flex items-center justify-center overflow-hidden">
+                        <video id="gym-vid-${ex.id}" src="${vidUrl}" autoplay loop muted playsinline class="w-full h-full object-cover"></video>
+                        <div class="absolute top-3 left-3 flex gap-1.5 z-10">
+                            <span class="bg-indigo-950/85 backdrop-blur-md text-emerald-400 text-[9px] font-black uppercase px-2.5 py-1 rounded-lg border border-emerald-500/30">${ex.muscle}</span>
+                            <span class="bg-white/85 backdrop-blur-md text-slate-800 text-[9px] font-bold uppercase px-2 py-1 rounded-lg">${ex.equipment}</span>
+                        </div>
+                        <div class="absolute bottom-3 right-3 flex gap-2 z-10">
+                            <button id="btn-gender-${ex.id}" onclick="window.app.toggleGymGender(${ex.id})" class="bg-black/70 hover:bg-black text-white text-[10px] font-bold px-2.5 py-1.5 rounded-lg backdrop-blur-sm transition-all">${st.gender === 'male' ? '👨 Hombre' : '👩 Mujer'}</button>
+                            <button id="btn-angle-${ex.id}" onclick="window.app.toggleGymAngle(${ex.id})" class="bg-black/70 hover:bg-black text-white text-[10px] font-bold px-2.5 py-1.5 rounded-lg backdrop-blur-sm transition-all">${st.angle === 0 ? '🔄 Frente' : '🔄 Lateral'}</button>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start gap-2 mb-3">
+                                <h3 class="text-base font-black text-indigo-950 uppercase tracking-tight">${ex.name}</h3>
+                                <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-md ${ex.difficulty === 'Principiante' ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'}">${ex.difficulty}</span>
+                            </div>
+                            <details class="mb-4 group">
+                                <summary class="cursor-pointer text-[10px] font-black uppercase text-indigo-600 hover:text-emerald-500 transition-colors flex items-center gap-1 select-none">
+                                    <span>📖 Ver Técnica y Pasos</span>
+                                </summary>
+                                <ol class="mt-3 pl-1 space-y-1 bg-slate-50 p-3 rounded-2xl border border-slate-100">
+                                    ${stepsHtml}
+                                </ol>
+                            </details>
+                        </div>
+                        <button onclick="window.app.addGymToWorkout(${ex.id})" class="w-full bg-indigo-950 hover:bg-emerald-500 hover:text-indigo-950 text-white py-3 rounded-xl font-black text-xs uppercase tracking-wider active:scale-95 transition-all shadow-sm flex items-center justify-center gap-2">
+                            <span>➕</span> Añadir a Rutina
+                        </button>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        },
+
+        addGymToWorkout(exId) {
+            const ex = this.gymExercises.find(e => e.id === exId);
+            if (!ex) return;
+            this.gymWorkout.push({
+                id: ex.id,
+                name: ex.name,
+                muscle: ex.muscle,
+                equipment: ex.equipment,
+                video: ex.preview_video || '',
+                sets: 4,
+                reps: '10-12',
+                weight: '15',
+                rest: '90'
+            });
+            this.updateGymCartCount();
+            alert(`✅ ${ex.name} añadido a tu rutina de gym.`);
+        },
+
+        updateGymCartCount() {
+            const el = document.getElementById('gym-cart-count');
+            if (el) el.innerText = this.gymWorkout.length;
+        },
+
+        openGymWorkoutModal() {
+            this.renderGymWorkoutItems();
+            document.getElementById('gymWorkoutModal').style.display = 'flex';
+        },
+
+        closeGymWorkoutModal() {
+            document.getElementById('gymWorkoutModal').style.display = 'none';
+        },
+
+        renderGymWorkoutItems() {
+            const container = document.getElementById('gym-workout-items');
+            if (!container) return;
+            if (this.gymWorkout.length === 0) {
+                container.innerHTML = '<div class="text-center py-12 text-slate-400 font-bold uppercase text-xs">Tu rutina está vacía. Añade ejercicios desde la biblioteca.</div>';
+                return;
+            }
+            container.innerHTML = this.gymWorkout.map((item, idx) => `
+                <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                    <div class="flex-1">
+                        <div class="flex items-center gap-2">
+                            <span class="bg-emerald-500 text-indigo-950 text-[9px] font-black px-2 py-0.5 rounded-md">#${idx+1}</span>
+                            <h4 class="text-xs font-black text-indigo-950 uppercase">${item.name}</h4>
+                            <span class="text-[9px] text-slate-400 uppercase font-bold">(${item.muscle})</span>
+                        </div>
+                        ${item.video ? `<a href="${item.video}" target="_blank" class="text-[10px] text-emerald-600 hover:underline font-bold mt-1 inline-block">▶️ Ver Video Demostrativo</a>` : ''}
+                    </div>
+                    <div class="grid grid-cols-4 gap-2 w-full md:w-auto">
+                        <div>
+                            <span class="text-[8px] font-black uppercase text-slate-400 block">Series</span>
+                            <input type="number" value="${item.sets}" onchange="window.app.gymWorkout[${idx}].sets = this.value" class="w-16 bg-white border border-slate-200 text-center text-xs font-black rounded-lg py-1">
+                        </div>
+                        <div>
+                            <span class="text-[8px] font-black uppercase text-slate-400 block">Reps</span>
+                            <input type="text" value="${item.reps}" onchange="window.app.gymWorkout[${idx}].reps = this.value" class="w-16 bg-white border border-slate-200 text-center text-xs font-black rounded-lg py-1">
+                        </div>
+                        <div>
+                            <span class="text-[8px] font-black uppercase text-slate-400 block">Peso (kg)</span>
+                            <input type="text" value="${item.weight}" onchange="window.app.gymWorkout[${idx}].weight = this.value" class="w-16 bg-white border border-slate-200 text-center text-xs font-black rounded-lg py-1">
+                        </div>
+                        <div>
+                            <span class="text-[8px] font-black uppercase text-slate-400 block">Pausa</span>
+                            <input type="text" value="${item.rest}s" onchange="window.app.gymWorkout[${idx}].rest = this.value" class="w-16 bg-white border border-slate-200 text-center text-xs font-black rounded-lg py-1">
+                        </div>
+                    </div>
+                    <button onclick="window.app.removeGymWorkoutItem(${idx})" class="text-rose-500 hover:text-rose-700 text-sm font-black p-1">✕</button>
+                </div>
+            `).join('');
+        },
+
+        removeGymWorkoutItem(idx) {
+            this.gymWorkout.splice(idx, 1);
+            this.updateGymCartCount();
+            this.renderGymWorkoutItems();
+        },
+
+        clearGymWorkout() {
+            if (confirm("¿Vaciar todos los ejercicios de la rutina actual?")) {
+                this.gymWorkout = [];
+                this.updateGymCartCount();
+                this.renderGymWorkoutItems();
+            }
+        },
+
+        shareGymWhatsApp() {
+            if (this.gymWorkout.length === 0) return alert("Añade ejercicios a tu rutina antes de compartir.");
+            const title = document.getElementById('gym-workout-title').value || 'Rutina de Gym';
+            const athlete = document.getElementById('gym-workout-athlete').value || 'Atleta';
+            const focus = document.getElementById('gym-workout-focus').value || 'General';
+            let msg = `🏋️ *PIPEGIL ENTRENAMIENTO - RUTINA DE GYM*\n`;
+            msg += `👤 *Atleta:* ${athlete}\n`;
+            msg += `📋 *Rutina:* ${title} (${focus})\n`;
+            msg += `─────────────────────\n`;
+            this.gymWorkout.forEach((item, i) => {
+                msg += `*${i+1}. ${item.name}* (${item.muscle})\n`;
+                msg += `   • Series: ${item.sets} | Reps: ${item.reps} | Carga: ${item.weight} kg | Pausa: ${item.rest}s\n`;
+                if (item.video) msg += `   • 📹 Video: ${item.video}\n`;
+            });
+            msg += `─────────────────────\n`;
+            msg += `🔥 *PipeGil Entrenamiento - Alto Rendimiento*`;
+            const encoded = encodeURI(msg);
+            window.open(`https://api.whatsapp.com/send?text=${encoded}`, '_blank');
+        },
+
+        exportGymPDF() {
+            if (this.gymWorkout.length === 0) return alert("Añade ejercicios antes de exportar.");
+            const title = document.getElementById('gym-workout-title').value || 'Rutina de Gym';
+            const athlete = document.getElementById('gym-workout-athlete').value || 'Atleta';
+            const focus = document.getElementById('gym-workout-focus').value || 'General';
+
+            const printDiv = document.createElement('div');
+            printDiv.style.padding = '30px';
+            printDiv.style.fontFamily = 'Inter, sans-serif';
+            printDiv.style.color = '#1e1b4b';
+
+            let itemsRows = this.gymWorkout.map((item, i) => `
+                <tr style="border-bottom: 1px solid #e2e8f0; font-size: 11px;">
+                    <td style="padding: 10px; font-weight: 900; color: #10b981;">#${i+1}</td>
+                    <td style="padding: 10px;">
+                        <strong style="font-size: 13px; text-transform: uppercase;">${item.name}</strong><br>
+                        <span style="color: #64748b; font-size: 10px;">${item.muscle} • ${item.equipment}</span><br>
+                        ${item.video ? `<a href="${item.video}" style="color: #059669; font-size: 9px; font-weight: bold; text-decoration: underline;">▶️ Ver Video de Técnica</a>` : ''}
+                    </td>
+                    <td style="padding: 10px; text-align: center; font-weight: 800;">${item.sets}</td>
+                    <td style="padding: 10px; text-align: center; font-weight: 800;">${item.reps}</td>
+                    <td style="padding: 10px; text-align: center; font-weight: 800;">${item.weight} kg</td>
+                    <td style="padding: 10px; text-align: center; font-weight: 800;">${item.rest}s</td>
+                </tr>
+            `).join('');
+
+            printDiv.innerHTML = `
+                <div style="border-bottom: 4px solid #10b981; padding-bottom: 20px; margin-bottom: 25px; display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <h1 style="font-size: 26px; font-weight: 900; margin: 0; text-transform: uppercase; letter-spacing: -1px;">PIPEGIL ENTRENAMIENTO</h1>
+                        <p style="color: #10b981; font-weight: 800; font-size: 12px; margin: 4px 0 0; text-transform: uppercase; letter-spacing: 2px;">Plan de Gimnasio & Musculación</p>
+                    </div>
+                    <div style="text-align: right; font-size: 11px; color: #64748b;">
+                        <strong>Fecha:</strong> ${new Date().toLocaleDateString('es-CO')}<br>
+                        <strong>Atleta:</strong> ${athlete}
+                    </div>
+                </div>
+                <div style="background: #f8fafc; border-radius: 15px; padding: 15px; margin-bottom: 25px; border: 1px solid #e2e8f0; display: flex; justify-content: space-between;">
+                    <div><strong>Rutina:</strong> ${title}</div>
+                    <div><strong>Enfoque:</strong> ${focus}</div>
+                    <div><strong>Ejercicios:</strong> ${this.gymWorkout.length}</div>
+                </div>
+                <table style="width: 100%; border-collapse: collapse; margin-bottom: 30px;">
+                    <thead>
+                        <tr style="background: #1e1b4b; color: white; text-transform: uppercase; font-size: 10px; letter-spacing: 1px;">
+                            <th style="padding: 10px; text-align: left;">N°</th>
+                            <th style="padding: 10px; text-align: left;">Ejercicio & Técnica</th>
+                            <th style="padding: 10px; text-align: center;">Series</th>
+                            <th style="padding: 10px; text-align: center;">Reps</th>
+                            <th style="padding: 10px; text-align: center;">Carga</th>
+                            <th style="padding: 10px; text-align: center;">Pausa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        ${itemsRows}
+                    </tbody>
+                </table>
+                <div style="margin-top: 40px; padding-top: 15px; border-top: 1px dashed #cbd5e1; text-align: center; font-size: 10px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px;">
+                    PipeGil Entrenamiento • Plataforma de Alto Rendimiento Deportivo
+                </div>
+            `;
+
+            const opt = {
+                margin: 0.5,
+                filename: `Rutina_Gym_${athlete.replace(/\s+/g, '_')}_${new Date().toISOString().split('T')[0]}.pdf`,
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2, useCORS: true },
+                jsPDF: { unit: 'in', format: 'letter', orientation: 'portrait' }
+            };
+            html2pdf().set(opt).from(printDiv).save();
         }
     };
     document.addEventListener('DOMContentLoaded', () => window.app.init());

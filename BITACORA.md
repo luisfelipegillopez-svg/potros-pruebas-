@@ -5,16 +5,15 @@
 
 ## 📅 Registro de Cambios
 
-### [2026-11-27] - Transición a PipeGil Entrenamiento y Estructuración de Workspace
-- **Renombramiento del Proyecto:**
-  - Se actualizó el título y encabezados de la plataforma a **PipeGil Entrenamiento**.
-  - Se ajustó el archivo de infraestructura de Render (`render.yaml`) con el nuevo nombre de servicio: `name: pipegilentrenamiento`.
-  - Se actualizaron los títulos, logos y modales de inicio de sesión en `templates/index.html`.
-- **Creación del Workspace Centralizado:**
-  - Se creó la carpeta de trabajo dedicada en el Escritorio: `C:\Users\Usuario\Desktop\pipegilentrenamiento`.
-  - Se generó el paquete completo de especificaciones técnicas en `specs/` (01 a 08 y README).
-  - Se estructuró el `MEMORY_BANK.md`, `ESTADO_ACTUAL_Y_REGLAS.md`, `AGENTS.md` y `BITACORA.md`.
-  - Se integró el script de inicio local directo `INICIAR_LOCAL.bat`.
+### [2026-11-27] - Transición a PipeGil Entrenamiento y Módulo Gym con Videos MuscleWiki
+- **Integración de Logo Oficial:** Se integró el logo oficial del usuario (`static/logos/logo-pipegil.jpg`) en cabeceras, modales y PDF.
+- **Creación de la Zona Gym & Videos HD:**
+  - Extracción y normalización de 36 ejercicios biomecánicos con videos demostrativos en MP4 de alta velocidad (perspectivas frontal/lateral y demostradores masculino/femenino) desde MuscleWiki para los 9 grupos musculares principales (Pecho, Espalda, Hombros, Bíceps, Tríceps, Cuádriceps, Isquios, Glúteos y Abdomen).
+  - Base de datos local persistida en `static/data/exercises_db.json`.
+  - Endpoint REST `/api/exercises` con soporte de filtrado por grupo muscular.
+  - Interfaz SPA responsiva con chips de filtrado por músculo, buscador en vivo y tarjeta con reproductor de video HTML5 interactivo.
+  - Drawer / Modal interactivo de **"Mi Rutina de Gym"** con configuración de Series, Reps, Peso y Descanso.
+  - Exportación de rutina a **PDF profesional** con enlaces directos a los videos y función para **compartir directamente por WhatsApp**.
 
 ---
 

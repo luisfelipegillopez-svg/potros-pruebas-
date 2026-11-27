@@ -70,6 +70,21 @@ def airtable_request(table_name, method='GET', data=None):
 @app.route('/')
 def index(): return render_template('index.html')
 
+@app.route('/api/exercises')
+def get_exercises():
+    try:
+        db_path = os.path.join(os.path.dirname(__file__), 'static', 'data', 'exercises_db.json')
+        if os.path.exists(db_path):
+            with open(db_path, 'r', encoding='utf-8') as f:
+                data = json.load(f)
+            muscle = request.args.get('muscle')
+            if muscle and muscle.lower() != 'todos':
+                data = [e for e in data if e.get('muscle', '').lower() == muscle.lower() or e.get('muscle_slug', '').lower() == muscle.lower()]
+            return jsonify(data)
+        return jsonify([])
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+
 @app.route('/api/login/staff', methods=['POST'])
 def login_staff():
     user_sent = str(request.json.get('user', '')).strip().lower()

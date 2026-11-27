@@ -1,0 +1,802 @@
+[
+  {
+    "id": 4,
+    "name": "Press de banca con barra",
+    "muscle": "Pecho",
+    "muscle_slug": "chest",
+    "equipment": "Barra olímpica",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Acuéstate boca arriba en el banco con los pies apoyados en el suelo. Con los brazos extendidos, desengancha la barra.",
+      "Baja la barra hasta la mitad del pecho.",
+      "Eleva la barra hasta bloquear los codos."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-barbell-bench-press-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-barbell-bench-press-side_KciuhbB.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-barbell-bench-press-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-barbell-bench-press-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-barbell-bench-press-front.mp4"
+  },
+  {
+    "id": 182,
+    "name": "Flexiones",
+    "muscle": "Pecho",
+    "muscle_slug": "chest",
+    "equipment": "Peso Corporal",
+    "difficulty": "Principiante",
+    "steps": [
+      "Coloca las manos firmemente en el suelo, justo debajo de los hombros.",
+      "Mantén la espalda plana para que todo tu cuerpo quede alineado y baja el cuerpo lentamente.",
+      "Lleva las escápulas hacia atrás y hacia abajo, manteniendo los codos pegados al cuerpo",
+      "Exhala mientras empujas de vuelta a la posición inicial."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Bodyweight-push-up-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Bodyweight-push-up-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Bodyweight-push-up-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Bodyweight-push-up-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Bodyweight-push-up-front.mp4"
+  },
+  {
+    "id": 398,
+    "name": "Press De Banca Inclinado Con Mancuernas",
+    "muscle": "Pecho",
+    "muscle_slug": "chest",
+    "equipment": "Mancuernas",
+    "difficulty": "Principiante",
+    "steps": [
+      "Acuéstate en el banco inclinado con los pies en el suelo. Eleva las mancuernas hasta extender completamente los brazos.",
+      "Baja las mancuernas hasta el centro del pecho.",
+      "Levanta las mancuernas hasta bloquear los codos."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-incline-bench-press-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-incline-bench-press-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-incline-bench-press-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-incline-bench-press-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-incline-bench-press-front.mp4"
+  },
+  {
+    "id": 1507,
+    "name": "Máquina de Apertura de Pecho",
+    "muscle": "Pecho",
+    "muscle_slug": "chest",
+    "equipment": "Máquina",
+    "difficulty": "Principiante",
+    "steps": [
+      "Ajusta la altura del asiento para que los agarres queden a la altura del pecho. Siéntate y sujeta los agarres con los codos ligeramente flexionados.",
+      "Acerca las asas lentamente hacia delante y mantén la tensión. Concéntrate en apretar los pectorales.",
+      "Devuelve los agarres a la posición inicial con un movimiento controlado. Mantén el pecho erguido en todo momento. Repite para las repeticiones."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Machine-machine-pec-fly-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Machine-machine-pec-fly-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Machine-machine-pec-fly-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Machine-machine-pec-fly-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Machine-machine-pec-fly-side.mp4"
+  },
+  {
+    "id": 184,
+    "name": "Dominadas Supinas",
+    "muscle": "Espalda / Dorsales",
+    "muscle_slug": "lats",
+    "equipment": "Peso Corporal",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Agarra la barra con las manos a la anchura de los hombros, con agarre supinado (palmas hacia ti)",
+      "Con el cuerpo colgando y los brazos completamente extendidos, tira de ti hacia arriba hasta que la barbilla quede por encima de la barra.",
+      "Vuelve lentamente a la posición inicial. Repite."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-bodyweight-chinup-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-bodyweight-chinup-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-bodyweight-chinup-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-bodyweight-chinup-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-bodyweight-chinup-front.mp4"
+  },
+  {
+    "id": 232,
+    "name": "Oración en polea para dorsales",
+    "muscle": "Espalda / Dorsales",
+    "muscle_slug": "lats",
+    "equipment": "Poleas",
+    "difficulty": "Avanzado",
+    "steps": [
+      "Puedes usar cualquier agarre. El cable debe colocarse en la posición más alta de la máquina.",
+      "Sujeta el accesorio y retrocede unos pasos. Mueve los glúteos hacia atrás hasta inclinarte hacia delante. Mantén las orejas entre los brazos.",
+      "Inicia el movimiento con los hombros, no con los codos. Al flexionar el hombro, empuja las caderas hacia adelante hasta que toquen el anclaje."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Cables-cable-lat-prayer-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Cables-cable-lat-prayer-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Cables-cable-lat-prayer-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Cables-cable-lat-prayer-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Cables-cable-lat-prayer-front.mp4"
+  },
+  {
+    "id": 282,
+    "name": "Remo con mancuerna unilateral",
+    "muscle": "Espalda / Dorsales",
+    "muscle_slug": "lats",
+    "equipment": "Mancuernas",
+    "difficulty": "Principiante",
+    "steps": [
+      "Apoya el brazo que no trabaja sobre algo estable (banco, cajón). Coloca las piernas de forma escalonada, con la pierna del mismo lado que el brazo que trabaja atrás.",
+      "Procura dejar el tronco paralelo al suelo. Eso ampliará tu rango de movimiento.",
+      "Deja el brazo colgando y lleva el codo hacia atrás. Imagina que tienes una pelota de tenis en la axila y apriétala en cada repetición."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-row-unilateral-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-row-unilateral-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-row-unilateral-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-row-unilateral-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-row-unilateral-front.mp4"
+  },
+  {
+    "id": 25,
+    "name": "Dominadas",
+    "muscle": "Espalda / Dorsales",
+    "muscle_slug": "lats",
+    "equipment": "Peso Corporal",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Sujeta la barra con agarre prono; brazos y hombros completamente extendidos.",
+      "Tira de tu cuerpo hacia arriba hasta que la barbilla quede por encima de la barra.",
+      "Baja el cuerpo de nuevo a la posición inicial."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-bodyweight-pullup-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-bodyweight-pullup-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-bodyweight-pullup-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-bodyweight-pullup-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-bodyweight-pullup-front.mp4"
+  },
+  {
+    "id": 303,
+    "name": "Press militar con barra",
+    "muscle": "Hombros",
+    "muscle_slug": "shoulders",
+    "equipment": "Barra olímpica",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Toma un agarre aproximadamente a la anchura de los hombros. Debe formarse una línea recta desde el codo hasta el puño (antebrazos verticales).",
+      "Mete la barbilla hacia atrás y empuja el peso hacia el techo extendiendo el codo y flexionando el hombro.",
+      "Empuja hasta que tus codos estén extendidos y adelanta ligeramente la cabeza.",
+      "Vuelve a la posición inicial con control. Mete la barbilla hacia atrás para que la barra pase por delante de la cara con seguridad."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-overhead-press-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-overhead-press-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-overhead-press-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-overhead-press-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Barbell-barbell-overhead-press-front.mp4"
+  },
+  {
+    "id": 45,
+    "name": "Press Militar con Mancuernas Sentado",
+    "muscle": "Hombros",
+    "muscle_slug": "shoulders",
+    "equipment": "Mancuernas",
+    "difficulty": "Principiante",
+    "steps": [
+      "Siéntate en un banco con respaldo. Eleva las mancuernas hasta la altura de los hombros con las palmas hacia delante.",
+      "Eleva las mancuernas hacia arriba y haz una pausa en la posición contraída.",
+      "Baja las pesas de vuelta a la posición inicial."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-dumbbell-seated-overhead-press-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-dumbbell-seated-overhead-press-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-dumbbell-seated-overhead-press-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-dumbbell-seated-overhead-press-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-dumbbell-seated-overhead-press-front.mp4"
+  },
+  {
+    "id": 227,
+    "name": "Elevación Lateral con Cable (Una Mano, Polea Baja)",
+    "muscle": "Hombros",
+    "muscle_slug": "shoulders",
+    "equipment": "Poleas",
+    "difficulty": "Principiante",
+    "steps": [
+      "Usa un agarre con la polea en la posición más baja de la máquina.",
+      "Realiza una abducción vertical del hombro, elevando el brazo recto hacia un lado.",
+      "Eleva el brazo hasta que quede paralelo al suelo y vuelve a la posición inicial."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Cables-cable-lateral-raise-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Cables-cable-lateral-raise-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Cables-cable-lateral-raise-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Cables-cable-lateral-raise-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Cables-cable-lateral-raise-front.mp4"
+  },
+  {
+    "id": 304,
+    "name": "Remo al mentón con barra",
+    "muscle": "Hombros",
+    "muscle_slug": "shoulders",
+    "equipment": "Barra olímpica",
+    "difficulty": "Avanzado",
+    "steps": [
+      "Toma un agarre prono doble, con las manos aproximadamente al ancho de los hombros.",
+      "Tira de los codos directamente hacia el techo. Intenta que la barra llegue al nivel de la barbilla o un poco por encima."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-upright-row-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-upright-row-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-upright-row-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-upright-row-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Barbell-barbell-upright-row-side.mp4"
+  },
+  {
+    "id": 184,
+    "name": "Dominadas Supinas",
+    "muscle": "Bíceps",
+    "muscle_slug": "biceps",
+    "equipment": "Peso Corporal",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Agarra la barra con las manos a la anchura de los hombros, con agarre supinado (palmas hacia ti)",
+      "Con el cuerpo colgando y los brazos completamente extendidos, tira de ti hacia arriba hasta que la barbilla quede por encima de la barra.",
+      "Vuelve lentamente a la posición inicial. Repite."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-bodyweight-chinup-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-bodyweight-chinup-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-bodyweight-chinup-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-bodyweight-chinup-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-bodyweight-chinup-front.mp4"
+  },
+  {
+    "id": 1,
+    "name": "Curl con barra",
+    "muscle": "Bíceps",
+    "muscle_slug": "biceps",
+    "equipment": "Barra olímpica",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Mantén la parte superior de los brazos inmóvil; flexiona los codos y lleva las pesas hacia delante, contrayendo los bíceps al exhalar.",
+      "Continúa el movimiento hasta que tus bíceps estén completamente contraídos y la barra esté al nivel de los hombros.",
+      "Mantén la posición contraída durante un segundo y contrae los bíceps con fuerza.",
+      "Baja lentamente el peso hasta la posición inicial."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-curl-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-curl-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-curl-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-curl-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Barbell-barbell-curl-front.mp4"
+  },
+  {
+    "id": 1489,
+    "name": "Curl de Bíceps con Mancuerna en Banco Scott",
+    "muscle": "Bíceps",
+    "muscle_slug": "biceps",
+    "equipment": "Mancuernas",
+    "difficulty": "Principiante",
+    "steps": [
+      "Siéntate en el banco Scott, sujeta una mancuerna en cada mano con los brazos extendidos y las palmas hacia arriba.",
+      "Realiza curl de bíceps con mancuernas hacia el hombro, mantén el brazo superior inmóvil y los codos pegados.",
+      "Baja la mancuerna lentamente hasta la posición inicial."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-preacher-curl-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-preacher-curl-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-preacher-curl-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-preacher-curl-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-preacher-curl-side.mp4"
+  },
+  {
+    "id": 1530,
+    "name": "Curl inclinado con mancuernas",
+    "muscle": "Bíceps",
+    "muscle_slug": "biceps",
+    "equipment": "Mancuernas",
+    "difficulty": "Principiante",
+    "steps": [
+      "Sujeta las mancuernas con agarre supino. Siéntate en un banco inclinado.",
+      "Eleva la mancuerna lentamente hasta la altura del pecho",
+      "Vuelve a la posición inicial y repite."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-incline-curl-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-incline-curl-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-incline-curl-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-incline-curl-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-incline-curl-front.mp4"
+  },
+  {
+    "id": 241,
+    "name": "Extensión de Tríceps en Polea Alta con Cuerda",
+    "muscle": "Tríceps",
+    "muscle_slug": "triceps",
+    "equipment": "Poleas",
+    "difficulty": "Principiante",
+    "steps": [
+      "El cable debe colocarse en la parte más alta de la máquina.",
+      "Asegúrate de mantener la parte superior del brazo pegada al costado. Extiende los codos hasta sentir la contracción de los tríceps."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Cables-cable-push-down-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Cables-cable-push-down-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Cables-cable-push-down-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Cables-cable-push-down-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Cables-cable-push-down-side.mp4"
+  },
+  {
+    "id": 211,
+    "name": "Press de banca con agarre cerrado (barra)",
+    "muscle": "Tríceps",
+    "muscle_slug": "triceps",
+    "equipment": "Barra olímpica",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Acuéstate en el banco con los pies en el suelo. Con un agarre estrecho en la barra, extiende los brazos.",
+      "Baja la barra hasta la parte media-baja del pecho.",
+      "Eleva la barra lentamente hasta bloquear los codos."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-close-grip-bench-press-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-close-grip-bench-press-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-close-grip-bench-press-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-close-grip-bench-press-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Barbell-barbell-close-grip-bench-press-side.mp4"
+  },
+  {
+    "id": 285,
+    "name": "Extensión de tríceps con mancuernas",
+    "muscle": "Tríceps",
+    "muscle_slug": "triceps",
+    "equipment": "Mancuernas",
+    "difficulty": "Principiante",
+    "steps": [
+      "Acuéstate boca arriba en el suelo o en un banco con los puños extendidos hacia el techo y con agarre neutro.",
+      "Dobla los codos hasta que los puños estén junto a las sienes. Luego extiéndelos y contrae los tríceps en la parte superior del movimiento."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-skullcrusher-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-skullcrusher-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-skullcrusher-side.mp4"
+  },
+  {
+    "id": 18,
+    "name": "Fondos en banco",
+    "muscle": "Tríceps",
+    "muscle_slug": "triceps",
+    "equipment": "Peso Corporal",
+    "difficulty": "Principiante",
+    "steps": [
+      "Sujeta el borde del banco con las manos. Mantén los pies juntos y las piernas rectas.",
+      "Baja el cuerpo en línea recta.",
+      "Empuja lentamente hacia arriba hasta la posición inicial.",
+      "CONSEJO: Hazlo más difícil elevando los pies del suelo y añadiendo peso."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Bodyweight-bench-dips-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Bodyweight-bench-dips-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Bodyweight-bench-dips-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Bodyweight-bench-dips-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Bodyweight-bench-dips-front.mp4"
+  },
+  {
+    "id": 8,
+    "name": "Sentadilla con barra",
+    "muscle": "Cuádriceps",
+    "muscle_slug": "quads",
+    "equipment": "Barra olímpica",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Párate con los pies a la anchura de los hombros. Mantén la curvatura natural de la espalda, aprieta los omóplatos y eleva el pecho.",
+      "Agarra la barra sobre los hombros y apóyala en la parte alta de la espalda. Saca la barra del soporte enderezando las piernas y da un paso atrás.",
+      "Flexiona las rodillas al bajar el peso sin cambiar la postura de la espalda hasta que las caderas queden por debajo de las rodillas.",
+      "Devuelve la barra a la posición inicial, empuja con las piernas y exhala en la parte superior."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-squat-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-squat-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-squat-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-squat-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Barbell-barbell-squat-side.mp4"
+  },
+  {
+    "id": 11,
+    "name": "Sentadilla con mancuerna",
+    "muscle": "Cuádriceps",
+    "muscle_slug": "quads",
+    "equipment": "Mancuernas",
+    "difficulty": "Principiante",
+    "steps": [
+      "Sujeta el peso apoyado en la parte superior del pecho, mantén los codos pegados. Los pies deben estar algo más abiertos que la anchura de los hombros.",
+      "Baja a la sentadilla, manteniendo los codos por dentro de la línea de las rodillas.",
+      "Empuja con los talones manteniendo el pecho arriba y vuelve a la posición inicial."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-dumbbell-goblet-squat-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-dumbbell-goblet-squat-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-dumbbell-goblet-squat-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-dumbbell-goblet-squat-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-dumbbell-goblet-squat-front.mp4"
+  },
+  {
+    "id": 10,
+    "name": "Extensión de piernas en máquina",
+    "muscle": "Cuádriceps",
+    "muscle_slug": "quads",
+    "equipment": "Máquina",
+    "difficulty": "Principiante",
+    "steps": [
+      "Siéntate en la máquina con la espalda contra el cojín y ajusta la máquina que estés usando para que tus rodillas formen un ángulo de 90 grados en la posición inicial.",
+      "Eleva el peso extendiendo las rodillas hacia afuera, luego baja la pierna a la posición inicial. Ambos movimientos deben realizarse de forma lenta y controlada."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-machine-leg-extension-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-machine-leg-extension-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-machine-leg-extension-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-machine-leg-extension-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-machine-leg-extension-front.mp4"
+  },
+  {
+    "id": 358,
+    "name": "Step-up con barra",
+    "muscle": "Cuádriceps",
+    "muscle_slug": "quads",
+    "equipment": "Barra olímpica",
+    "difficulty": "Principiante",
+    "steps": [
+      "Ponte de pie frente a una caja o banco resistente, aproximadamente a la altura de las rodillas, sosteniendo una barra sobre la parte alta de la espalda y los hombros con un agarre por encima.",
+      "Apoya el pie derecho en el cajón y empuja con el talón para elevar el cuerpo y subir sobre el cajón.",
+      "Baja con el pie derecho."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-barbell-step-up-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-barbell-step-up-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-barbell-step-up-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-barbell-step-up-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-barbell-step-up-front.mp4"
+  },
+  {
+    "id": 27,
+    "name": "Peso muerto piernas rígidas con barra",
+    "muscle": "Isquiotibiales",
+    "muscle_slug": "hamstrings",
+    "equipment": "Barra olímpica",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Colócate de pie con la barra junto a tus espinillas y los pies a la anchura de los hombros.",
+      "Inclínate hacia adelante desde las caderas y mantén las rodillas lo más extendidas posible.",
+      "Sujeta la barra y extiende las caderas manteniendo la espalda recta.",
+      "Desde la posición de pie, baja el peso de forma controlada.",
+      "Puedes bajar el peso hasta el suelo o detenerte antes de tocarlo, según tu movilidad."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-barbell-stiff-leg-deadlift-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-barbell-stiff-leg-deadlift-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-barbell-stiff-leg-deadlift-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-barbell-stiff-leg-deadlift-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-barbell-stiff-leg-deadlift-front.mp4"
+  },
+  {
+    "id": 705,
+    "name": "Elevación glúteo-femoral",
+    "muscle": "Isquiotibiales",
+    "muscle_slug": "hamstrings",
+    "equipment": "Máquina",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Colócate en una máquina GHD o, si no dispones de una, usa una pelota de estabilidad o un banco.",
+      "Ajusta el equipo a tu cuerpo: coloca el reposapiés a una altura adecuada y asegúrate de que tus pies estén bien fijados.",
+      "Comienza el movimiento bajando lentamente la parte superior del cuerpo hacia el suelo, mantén el torso y las piernas alineados.",
+      "Cuando llegues al punto más bajo, donde tu cuerpo esté paralelo al suelo o hasta donde puedas llegar cómodamente, pausa brevemente.",
+      "Activa de nuevo los glúteos y los isquiotibiales mientras te impulsas hacia arriba hasta la posición inicial, aprovechando la fuerza de la cadena posterior."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-machine-glute-ham-raise-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-machine-glute-ham-raise-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-machine-glute-ham-raise-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-machine-glute-ham-raise-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-machine-glute-ham-raise-front.mp4"
+  },
+  {
+    "id": 28,
+    "name": "Curl femoral en máquina",
+    "muscle": "Isquiotibiales",
+    "muscle_slug": "hamstrings",
+    "equipment": "Máquina",
+    "difficulty": "Principiante",
+    "steps": [
+      "Recuéstate en la máquina, colocando las piernas por debajo de la palanca acolchada. Sitúa las piernas de forma que la palanca acolchada quede por debajo de los músculos de la pantorrilla.",
+      "Sujétate de las asas laterales de la máquina y eleva lentamente el peso con las piernas, con las puntas de los pies apuntando hacia delante.",
+      "Pausa en el punto más alto del movimiento, luego regresa lentamente a la posición inicial."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-machine-hamstring-curl-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-machine-hamstring-curl-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-machine-hamstring-curl-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-machine-hamstring-curl-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-machine-hamstring-curl-front.mp4"
+  },
+  {
+    "id": 301,
+    "name": "Buenos días con barra baja",
+    "muscle": "Isquiotibiales",
+    "muscle_slug": "hamstrings",
+    "equipment": "Barra olímpica",
+    "difficulty": "Avanzado",
+    "steps": [
+      "Coloca la barra entre los trapecios y los deltoides posteriores. Retrae las escápulas para crear una repisa donde apoye la barra.",
+      "Empuja las caderas hacia atrás hasta que sientas un estiramiento en los isquiotibiales. Esto indica que te estás acercando al final de tu Range of Motion sin redondear la espalda.",
+      "Cuando notes el estiramiento, empuja las caderas hacia adelante hasta quedar de pie."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-low-bar-good-morning-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-low-bar-good-morning-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-low-bar-good-morning-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-low-bar-good-morning-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Barbell-barbell-low-bar-good-morning-side.mp4"
+  },
+  {
+    "id": 8,
+    "name": "Sentadilla con barra",
+    "muscle": "Glúteos",
+    "muscle_slug": "glutes",
+    "equipment": "Barra olímpica",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Párate con los pies a la anchura de los hombros. Mantén la curvatura natural de la espalda, aprieta los omóplatos y eleva el pecho.",
+      "Agarra la barra sobre los hombros y apóyala en la parte alta de la espalda. Saca la barra del soporte enderezando las piernas y da un paso atrás.",
+      "Flexiona las rodillas al bajar el peso sin cambiar la postura de la espalda hasta que las caderas queden por debajo de las rodillas.",
+      "Devuelve la barra a la posición inicial, empuja con las piernas y exhala en la parte superior."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-squat-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-squat-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-squat-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-squat-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Barbell-barbell-squat-side.mp4"
+  },
+  {
+    "id": 27,
+    "name": "Peso muerto piernas rígidas con barra",
+    "muscle": "Glúteos",
+    "muscle_slug": "glutes",
+    "equipment": "Barra olímpica",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Colócate de pie con la barra junto a tus espinillas y los pies a la anchura de los hombros.",
+      "Inclínate hacia adelante desde las caderas y mantén las rodillas lo más extendidas posible.",
+      "Sujeta la barra y extiende las caderas manteniendo la espalda recta.",
+      "Desde la posición de pie, baja el peso de forma controlada.",
+      "Puedes bajar el peso hasta el suelo o detenerte antes de tocarlo, según tu movilidad."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-barbell-stiff-leg-deadlift-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-barbell-stiff-leg-deadlift-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-barbell-stiff-leg-deadlift-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-barbell-stiff-leg-deadlift-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-barbell-stiff-leg-deadlift-front.mp4"
+  },
+  {
+    "id": 30,
+    "name": "Hip Thrust con barra",
+    "muscle": "Glúteos",
+    "muscle_slug": "glutes",
+    "equipment": "Barra olímpica",
+    "difficulty": "Principiante",
+    "steps": [
+      "Siéntate en el suelo con un banco detrás de ti. Coloca la barra sobre tus piernas, justo por encima de las caderas.",
+      "Recuéstate en el banco con los hombros apoyados y extiende los brazos hacia los lados, usando el banco como soporte.",
+      "Levanta el peso empujando con los pies y extendiendo las caderas hacia arriba. Apoya el peso en los hombros y los pies.",
+      "Extiende lentamente todo lo que puedas y vuelve lentamente a la posición inicial."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-hip-thrust-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-hip-thrust-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-hip-thrust-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-hip-thrust-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Barbell-barbell-hip-thrust-front.mp4"
+  },
+  {
+    "id": 11,
+    "name": "Sentadilla con mancuerna",
+    "muscle": "Glúteos",
+    "muscle_slug": "glutes",
+    "equipment": "Mancuernas",
+    "difficulty": "Principiante",
+    "steps": [
+      "Sujeta el peso apoyado en la parte superior del pecho, mantén los codos pegados. Los pies deben estar algo más abiertos que la anchura de los hombros.",
+      "Baja a la sentadilla, manteniendo los codos por dentro de la línea de las rodillas.",
+      "Empuja con los talones manteniendo el pecho arriba y vuelve a la posición inicial."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-dumbbell-goblet-squat-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-dumbbell-goblet-squat-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-dumbbell-goblet-squat-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-dumbbell-goblet-squat-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-dumbbell-goblet-squat-front.mp4"
+  },
+  {
+    "id": 327,
+    "name": "Plancha alta",
+    "muscle": "Abdomen",
+    "muscle_slug": "abdominals",
+    "equipment": "Peso Corporal",
+    "difficulty": "Principiante",
+    "steps": [
+      "Colócate en posición de rodillas con las manos apoyadas en el suelo.",
+      "Levanta las rodillas del suelo. Mantén esta posición con la espalda recta."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Bodyweight-hand-plank-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Bodyweight-hand-plank-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Bodyweight-hand-plank-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Bodyweight-hand-plank-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Bodyweight-hand-plank-front.mp4"
+  },
+  {
+    "id": 309,
+    "name": "Abdominal con barra",
+    "muscle": "Abdomen",
+    "muscle_slug": "abdominals",
+    "equipment": "Barra olímpica",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Sujeta la barra con un agarre ligeramente más ancho que la anchura de los hombros. Empuja la barra hacia el techo y mantén los codos extendidos.",
+      "Contrae los abdominales y realiza un abdominal. Procura que tu torso quede vertical mientras mantienes la barra por encima de la cabeza."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-situp-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Barbell-barbell-situp-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-situp-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Barbell-barbell-situp-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Barbell-barbell-situp-side.mp4"
+  },
+  {
+    "id": 289,
+    "name": "Giro Ruso con Mancuerna",
+    "muscle": "Abdomen",
+    "muscle_slug": "abdominals",
+    "equipment": "Mancuernas",
+    "difficulty": "Intermedio",
+    "steps": [
+      "Siéntate en el suelo y flexiona las rodillas y las caderas hasta un 90 degree angle.",
+      "Tus pies deben quedar suspendidos del suelo. (Si eso es demasiado difícil, empieza con los talones en el suelo)",
+      "Gira la parte superior de la espalda para activar los oblicuos."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-russian-twist-side.mp4",
+      "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-russian-twist-front.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-russian-twist-side.mp4",
+      "https://musclewiki.com/api-next/videos/female-Dumbbells-dumbbell-russian-twist-front.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Dumbbells-dumbbell-russian-twist-side.mp4"
+  },
+  {
+    "id": 37,
+    "name": "Elevaciones De Piernas Tumbado",
+    "muscle": "Abdomen",
+    "muscle_slug": "abdominals",
+    "equipment": "Peso Corporal",
+    "difficulty": "Principiante",
+    "steps": [
+      "Acuéstate boca arriba con los brazos a los lados y las palmas hacia abajo.",
+      "Mantén las piernas juntas y tan rectas como sea posible.",
+      "Eleva lentamente las piernas hasta un ángulo de 90°, detente en esa posición o en la máxima altura que puedas alcanzar con las piernas, y luego baja las piernas lentamente.",
+      "La ejecución de estos movimientos debe ser lenta para no usar el impulso y así sacar el máximo provecho del ejercicio."
+    ],
+    "videos_male": [
+      "https://musclewiki.com/api-next/videos/male-Bodyweight-laying-leg-raises-front.mp4",
+      "https://musclewiki.com/api-next/videos/male-Bodyweight-laying-leg-raises-side.mp4"
+    ],
+    "videos_female": [
+      "https://musclewiki.com/api-next/videos/female-Bodyweight-laying-leg-raises-front.mp4",
+      "https://musclewiki.com/api-next/videos/female-Bodyweight-laying-leg-raises-side.mp4"
+    ],
+    "preview_video": "https://musclewiki.com/api-next/videos/male-Bodyweight-laying-leg-raises-front.mp4"
+  }
+]
